@@ -1,0 +1,20 @@
+# IVO CODING
+
+Programe pelo celular como num PC: editor de código, terminal Linux e um Agente de IA que cria, corrige e compila seus projetos. Sem root e sem precisar decorar comando.
+
+## Baixar
+Vá em **[Releases](../../releases/latest)** e baixe o arquivo `IvoCoding-vX.Y.Z.apk`.
+
+- Android 7 ou mais novo, com sistema de 64 bits (quase todo celular atual)
+- Na primeira instalação, o Android pede para permitir "instalar apps desta fonte"
+- Se você tinha a versão 2.0, desinstale ela antes (a assinatura mudou)
+
+## O que dá pra fazer
+- **Editar código** com cores de sintaxe, abas, teclas extras, busca em todos os arquivos e salvamento automático
+- **Terminal com Ubuntu** dentro do app. O app instala sozinho, com um toque: Node.js, Python, Git, Java, compiladores e FFmpeg
+- **Agente de IA** que escreve os arquivos, roda comandos e corrige erros. Funciona com opções grátis (NVIDIA, OpenRouter, Google Gemini, Groq e outras) e troca de IA sozinho se uma parar
+- **Criar apps Android no próprio celular**: o Agente faz o app e o botão Rodar gera o APK e abre o instalador
+- **Prévia** de sites e jogos em HTML/CSS/JS
+
+## Suas chaves
+As chaves de IA ficam só no seu celular. O app conversa direto com o provedor que você escolheu.
