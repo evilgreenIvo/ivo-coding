@@ -2,14 +2,6 @@
 
 Programe pelo celular como num PC: editor de código, terminal Linux e um Agente de IA que cria, corrige e compila seus projetos. Sem root e sem precisar decorar comando.
 
-> [!WARNING]
-> **O Google Play Protect está bloqueando a instalação** com a mensagem "App nocivo bloqueado: este app pode instalar apps potencialmente nocivos sem a sua permissão". Acreditamos que é um engano e estamos pedindo a revisão ao Google.
->
-> - Desde a 2.3.2 o app **não instala outros apps**: ele não tem mais essa permissão. O APK que você cria é salvo numa pasta e quem instala é você.
-> - No VirusTotal, **1 de 67** antivírus marca a 2.3.3, por causa do PRoot, a ferramenta de código aberto que faz o Linux rodar sem root. [Veja o resultado](https://www.virustotal.com/gui/file/698ebe73c6bdea7dd080752df7329c501efa352fbf5b2b305380a13fce46321e).
-> - **Não desative o Play Protect** por causa deste app. Se aparecer o bloqueio, espere a revisão.
-> - **Já tem o app?** Continue usando e não desinstale: desinstalar apaga os projetos guardados dentro dele.
-
 ## Baixar
 Vá em **[Releases](../../releases/latest)** e baixe o arquivo `IvoCoding-vX.Y.Z.apk`.
 
