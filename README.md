@@ -19,3 +19,6 @@ Vá em **[Releases](../../releases/latest)** e baixe o arquivo `IvoCoding-vX.Y.Z
 
 ## Suas chaves
 As chaves de IA ficam só no seu celular. O app conversa direto com o provedor que você escolheu.
+
+## Licenças
+O IVO CODING usa partes feitas por outras pessoas. Os créditos, as licenças e o código-fonte estão em [NOTICE.md](NOTICE.md).
