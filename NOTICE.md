@@ -19,6 +19,8 @@ O Ubuntu não vem dentro do app: ele é baixado de `cdimage.ubuntu.com` quando v
 
 O OpenCode (licença MIT, github.com/anomalyco/opencode) também não vem dentro do app: só é baixado, do GitHub oficial, se você ligar ele em Config. O IVO CODING não é feito pelo OpenCode nem tem ligação com ele.
 
+A Godot (licença MIT, godotengine.org) também não vem dentro do app: só é baixada, do GitHub oficial, quando você usa um projeto dela. Os jogos que você gerar levam a Godot dentro. O IVO CODING não é feito pela Godot Foundation nem tem ligação com ela.
+
 Para compilar projetos com Gradle, o app baixa, só quando precisa: o Android SDK, do Google, com os termos que você aceita na tela (developer.android.com/studio/terms); o aapt2, o aidl e o zipalign para aarch64, do projeto android-sdk-tools de lzhiyong (Apache-2.0); e as bibliotecas do Android NDK, do projeto termux-ndk de lzhiyong. Nada disso vem dentro do app. Android é marca do Google. O IVO CODING não tem ligação com o Google.
 
 ## Editor de código

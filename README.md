@@ -13,6 +13,8 @@ Vá em **[Releases](../../releases/latest)** e baixe o arquivo `IvoCoding-vX.Y.Z
 - **Editar código** com cores de sintaxe, abas, teclas extras, busca em todos os arquivos e salvamento automático
 - **Terminal com Ubuntu** dentro do app. O app instala sozinho, com um toque: Node.js, Python, Git, Java, compiladores e FFmpeg
 - **Agente de IA** que escreve os arquivos, roda comandos e corrige erros. Funciona com opções grátis (OpenCode e Kilo sem chave; NVIDIA, OpenRouter, Google Gemini, Groq e outras com chave grátis) e troca de IA sozinho se uma parar
+- **Jogos em Godot 4**: o Agente programa, você joga na Prévia e gera o APK no próprio celular
+- **Modo root opcional**: para quem já tem o celular com root. Vem desligado, e o Agente pede permissão a cada vez
 - **Rodar projetos prontos**: cole um link do GitHub e o app descobre o que é (site, React, Vite, app Android) e roda
 - **Servidor e bot** ficam ligados no celular enquanto o app estiver aberto
 - **Criar apps Android no próprio celular**: o Agente faz o app e o botão Rodar gera o APK e salva em IVO PROJECTS › APKs, para você instalar
