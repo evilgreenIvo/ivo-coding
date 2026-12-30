@@ -19,7 +19,7 @@ Vá em **[Releases](../../releases/latest)** e baixe o arquivo `IvoCoding-vX.Y.Z
 - **Servidor e bot** ficam ligados no celular enquanto o app estiver aberto
 - **Criar apps Android no próprio celular**: o Agente faz o app e o botão Rodar gera o APK e salva em IVO PROJECTS › APKs, para você instalar
 - **Seus arquivos na memória do celular**: cada projeto fica sempre atualizado na pasta IVO PROJECTS
-- **Prévia** de sites e jogos em HTML/CSS/JS (opcional, em Config)
+- **Prévia** de sites e jogos em HTML/CSS/JS na aba Prévia
 
 ## Suas chaves
 As chaves de IA ficam só no seu celular. O app conversa direto com o provedor que você escolheu. A pesquisa completa na internet usa a Parallel e só liga se você aceitar.

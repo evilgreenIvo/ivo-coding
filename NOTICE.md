@@ -33,6 +33,7 @@ Para compilar projetos com Gradle, o app baixa, só quando precisa: o Android SD
 | [Joni](https://github.com/jruby/joni) 2.2.6, do JRuby | Expressões regulares | [MIT](terceiros/licencas/MIT-joni.txt) | [GitHub](https://github.com/jruby/joni) |
 | [JCodings](https://github.com/jruby/jcodings) 1.0.63, do JRuby | Codificações de texto | [MIT](terceiros/licencas/MIT-jcodings.txt) | [GitHub](https://github.com/jruby/jcodings) |
 | Gramáticas do [VS Code](https://github.com/microsoft/vscode), da Microsoft | Cores por linguagem | [MIT](terceiros/licencas/LICENSE-vscode-grammars.txt) | [GitHub](https://github.com/microsoft/vscode) |
+| Gramáticas do [godot-vscode-plugin](https://github.com/godotengine/godot-vscode-plugin) 2.7.1, da comunidade da Godot, com uma regra do GDScript reescrita para o Sora Editor | Cores do código da Godot | [MIT](terceiros/licencas/LICENSE-godot-vscode-plugin.txt) | [GitHub](https://github.com/godotengine/godot-vscode-plugin) |
 
 ## Bibliotecas
 
